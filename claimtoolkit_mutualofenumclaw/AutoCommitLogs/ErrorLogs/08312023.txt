@@ -1,0 +1,9 @@
+Error occured on: 08/31/2023 10:21:01 on Site: D:\Inetpub\wwwroot\claimtoolkit_BerkshireHathaway
+	Error Message(s): 
+		FAILED TO PUSH.
+		More Detail: remote: Invalid username or password. fatal: Authentication failed for 'https://github.com/Claim-Toolkit/BerkshireHathaway.git/'
+
+
+	End of error log for  at 08/31/2023 10:21:01
+
+

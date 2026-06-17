@@ -1,0 +1,11 @@
+Error occured on: 08/14/2023 13:05:42 on Site: D:\Inetpub\wwwroot\claimtoolkit_BerkshireHathaway
+	Error Message(s): 
+		FAILED TO CONDUCT 'git add .'.
+		More Detail: error: short read while indexing testing/FromIndex.txt error: testing/FromIndex.txt: failed to insert into database
+error: unable to index file 'testing/FromIndex.txt'
+fatal: updating files failed
+
+
+	End of error log for  at 08/14/2023 13:05:42
+
+

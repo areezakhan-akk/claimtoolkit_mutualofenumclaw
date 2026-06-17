@@ -1,0 +1,168 @@
+Commit Made At: 08/19/2023 09:35:44 on Site: D:\Inetpub\wwwroot\claimtoolkit_BerkshireHathaway
+	Commit Message: Auto Commit: changes to file(s) _vti_pvt/doctodep.btr,images/_vti_cnf/calendar.gif,images/_vti_cnf/lemonade_logo.png,images/_vti_cnf/updateazbeu8.asp
+		File Name: _vti_pvt/doctodep.btr
+		File Size: 1269.515625 KB
+
+		File Name: images/_vti_cnf/calendar.gif
+		File Size: 0.3203125 KB
+
+		File Name: images/_vti_cnf/lemonade_logo.png
+		File Size: 0 KB
+
+		File Name: images/_vti_cnf/updateazbeu8.asp
+		File Size: 0.4462890625 KB
+
+	End of commit log made at 08/19/2023 09:35:44 for Site: D:\Inetpub\wwwroot\claimtoolkit_BerkshireHathaway
+
+
+Commit Made At: 08/19/2023 08:05:43 on Site: D:\Inetpub\wwwroot\claimtoolkit_BerkshireHathaway
+	Commit Message: Auto Commit: changes to file(s) _vti_cnf/login2.asp
+		File Name: _vti_cnf/login2.asp
+		File Size: 0.9091796875 KB
+
+	End of commit log made at 08/19/2023 08:05:43 for Site: D:\Inetpub\wwwroot\claimtoolkit_BerkshireHathaway
+
+
+Commit Made At: 08/19/2023 07:50:44 on Site: D:\Inetpub\wwwroot\claimtoolkit_BerkshireHathaway
+	Commit Message: Auto Commit: changes to file(s) Uploader/_vti_cnf/AuditAPIToHoldErrors.asp,Uploader/_vti_cnf/AuditAPIToHoldErrorsData.asp,Uploader/_vti_cnf/DeletedClaimList.asp,Uploader/_vti_cnf/Test.asp,Uploader/_vti_cnf/UploadAuditAPICustomHold_process.asp...
+		File Name: Uploader/_vti_cnf/AuditAPIToHoldErrors.asp
+		File Size: 1.736328125 KB
+
+		File Name: Uploader/_vti_cnf/AuditAPIToHoldErrorsData.asp
+		File Size: 2.041015625 KB
+
+		File Name: Uploader/_vti_cnf/DeletedClaimList.asp
+		File Size: 1.6435546875 KB
+
+		File Name: Uploader/_vti_cnf/Test.asp
+		File Size: 0.873046875 KB
+
+		File Name: Uploader/_vti_cnf/UploadAuditAPICustomHold_process.asp
+		File Size: 1.1826171875 KB
+
+		File Name: Uploader/_vti_cnf/tst100208.asp
+		File Size: 1.0595703125 KB
+
+		File Name: Uploader/_vti_cnf/upload.asp
+		File Size: 1.5947265625 KB
+
+		File Name: Uploader/_vti_cnf/upload1.asp
+		File Size: 2.7919921875 KB
+
+		File Name: Uploader/_vti_cnf/uploadAPI.asp
+		File Size: 1.083984375 KB
+
+		File Name: Uploader/_vti_cnf/uploadAPICorporate.asp
+		File Size: 1.3564453125 KB
+
+		File Name: Uploader/_vti_cnf/uploadAPICorporate_process.asp
+		File Size: 1.115234375 KB
+
+		File Name: Uploader/_vti_cnf/uploadAPISecondary.asp
+		File Size: 1.982421875 KB
+
+		File Name: Uploader/_vti_cnf/uploadAPISecondary_process.asp
+		File Size: 0.9599609375 KB
+
+		File Name: Uploader/_vti_cnf/uploadAPISupervisor.asp
+		File Size: 1.5712890625 KB
+
+		File Name: Uploader/_vti_cnf/uploadAPISupervisor_process.asp
+		File Size: 0.9609375 KB
+
+		File Name: Uploader/_vti_cnf/uploadAPI_process.asp
+		File Size: 0.951171875 KB
+
+		File Name: Uploader/_vti_cnf/uploadAuditAPICustomHold.asp
+		File Size: 1.4296875 KB
+
+		File Name: Uploader/_vti_cnf/uploadDeletes.asp
+		File Size: 1.2177734375 KB
+
+		File Name: Uploader/_vti_cnf/uploadDeletesProcess.asp
+		File Size: 0.955078125 KB
+
+		File Name: Uploader/_vti_cnf/uploadDoc.asp
+		File Size: 1.505859375 KB
+
+		File Name: Uploader/_vti_cnf/uploadDoc_process.asp
+		File Size: 1.00390625 KB
+
+		File Name: Uploader/_vti_cnf/uploadFromAudit.asp
+		File Size: 1.1220703125 KB
+
+		File Name: Uploader/_vti_cnf/uploadHierarchy.asp
+		File Size: 1.095703125 KB
+
+		File Name: Uploader/_vti_cnf/uploadHierarchy_process.asp
+		File Size: 0.95703125 KB
+
+		File Name: Uploader/_vti_cnf/uploadIA.asp
+		File Size: 2.8056640625 KB
+
+		File Name: Uploader/_vti_cnf/uploadInsured.asp
+		File Size: 1.060546875 KB
+
+		File Name: Uploader/_vti_cnf/uploadODReports.asp
+		File Size: 1.09375 KB
+
+		File Name: Uploader/_vti_cnf/uploadODReportsProcess.asp
+		File Size: 0.95703125 KB
+
+		File Name: Uploader/_vti_cnf/uploadQuestion.asp
+		File Size: 1.2333984375 KB
+
+		File Name: Uploader/_vti_cnf/uploadQuestion_process.asp
+		File Size: 0.95703125 KB
+
+		File Name: Uploader/_vti_cnf/uploadResult.asp
+		File Size: 1.1591796875 KB
+
+		File Name: Uploader/_vti_cnf/uploadResult_copy(1).asp
+		File Size: 1.169921875 KB
+
+		File Name: Uploader/_vti_cnf/upload_process.asp
+		File Size: 1.166015625 KB
+
+		File Name: Uploader/_vti_cnf/upload_processMaysdam.asp
+		File Size: 0.9296875 KB
+
+		File Name: Uploader/_vti_cnf/upload_processaudio.asp
+		File Size: 0.953125 KB
+
+		File Name: Uploader/_vti_cnf/upload_processbu.asp
+		File Size: 0.9296875 KB
+
+		File Name: Uploader/_vti_cnf/uploadaudio.asp
+		File Size: 2.921875 KB
+
+		File Name: Uploader/_vti_cnf/uploadexcel.asp
+		File Size: 3.087890625 KB
+
+		File Name: Uploader/_vti_cnf/uploadexcelIA.asp
+		File Size: 2.8076171875 KB
+
+		File Name: Uploader/_vti_cnf/uploadexcelmaysam.asp
+		File Size: 2.9755859375 KB
+
+		File Name: Uploader/_vti_cnf/uploadlogo.asp
+		File Size: 1.119140625 KB
+
+		File Name: Uploader/_vti_cnf/uploadlogo_process.asp
+		File Size: 0.763671875 KB
+
+		File Name: Uploader/_vti_cnf/uploadscene.asp
+		File Size: 1.533203125 KB
+
+		File Name: Uploader/_vti_cnf/uploadusers.asp
+		File Size: 1.087890625 KB
+
+		File Name: Uploader/_vti_cnf/uploadusers_process.asp
+		File Size: 0.953125 KB
+
+		File Name: _vti_pvt/doctodep.btr
+		File Size: 1269.515625 KB
+
+	End of commit log made at 08/19/2023 07:50:44 for Site: D:\Inetpub\wwwroot\claimtoolkit_BerkshireHathaway
+
+
